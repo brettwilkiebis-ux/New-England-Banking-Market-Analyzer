@@ -1,0 +1,6 @@
+.env
+.env.*
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
